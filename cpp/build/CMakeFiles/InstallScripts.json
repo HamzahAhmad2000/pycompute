@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/zaz/coding/pycompute/cpp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

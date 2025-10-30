@@ -1,0 +1,3 @@
+/home/zaz/coding/pycompute/cpp/build/CMakeFiles/compute.dir
+/home/zaz/coding/pycompute/cpp/build/CMakeFiles/edit_cache.dir
+/home/zaz/coding/pycompute/cpp/build/CMakeFiles/rebuild_cache.dir
